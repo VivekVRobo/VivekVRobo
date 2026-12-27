@@ -2,9 +2,7 @@
 
 **Robotics and Automation · ROS 2 · SLAM · Embedded Systems**
 
-My background is in Robotics and Automation. With MicroFactory, I worked on a 3-DOF robotic arm prototype and simulation; with TextSidekick, I worked on AI integrations and automation for machining and tool knowledge.
-
-My projects cover physical robot control, simulation benchmarking, and local-first AI execution. I try to be clear about what has been tested on hardware and what is still simulation work.
+My background is in Robotics and Automation. With MicroFactory, I worked on a 3-DOF robotic arm prototype and simulation. With TextSidekick, I worked on AI integrations and automation for machining and tool knowledge.
 
 [Portfolio](https://vivek-vala-portfolio.vercel.app/) · [Contact](https://vivek-vala-portfolio.vercel.app/#contact) · [Repositories](https://github.com/VivekVRobo?tab=repositories)
 
@@ -30,15 +28,15 @@ A ROS 2 and Gazebo setup for comparing an estimated trajectory with simulation g
 
 ### Universal Brain
 
-A local-first execution system with durable missions, authority checks, recovery, and verification.
+A local-first system for running agent tasks with durable state, authority checks, recovery, and verification.
 
 [Repository](https://github.com/VivekVRobo/universal-brain) · [Verification record](https://github.com/VivekVRobo/universal-brain/blob/main/docs/testing/ENGINEERING_AGENCY_V53_VERIFICATION.md)
 
 ## Open source
 
-- **FusionCore:** [PR #96](https://github.com/manankharwar/fusioncore/pull/96) fixed GNSS frame handling and TF validation. Merged upstream.
-- **Prefect:** [PR #23352](https://github.com/PrefectHQ/prefect/pull/23352) made flow-run activity chart cells navigable. Merged upstream.
-- I also have several fixes open in my [MoveIt 2 fork](https://github.com/VivekVRobo/moveit2); these are still separate from merged upstream contributions.
+- **FusionCore:** [PR #96](https://github.com/manankharwar/fusioncore/pull/96) merged upstream, fixing GNSS frame handling and TF validation. See the [project](https://github.com/manankharwar/fusioncore) and [original issue #81](https://github.com/manankharwar/fusioncore/issues/81).
+- **Prefect:** [PR #23352](https://github.com/PrefectHQ/prefect/pull/23352) merged upstream, making flow-run activity chart cells navigable.
+- **MoveIt 2:** I’m working through fixes in [my fork](https://github.com/VivekVRobo/moveit2); these are still separate from merged upstream contributions.
 
 ## Tools
 
