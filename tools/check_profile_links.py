@@ -13,6 +13,7 @@ EXPECTED_REPOSITORIES = {
     "gesture-controlled-robotic-arm",
     "slam-robot-ros2",
     "universal-brain",
+    "moveit2",
 }
 
 REQUIRED_EXTERNAL_LINKS = {
